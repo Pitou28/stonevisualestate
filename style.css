@@ -211,3 +211,18 @@ a.cc:hover{border-color:var(--gold)}
 .story-card p{color:var(--muted);margin-bottom:1rem;line-height:1.75}
 .story-card p strong{color:var(--navy)}
 @media (max-width:980px){.story-grid{grid-template-columns:1fr}.story-side{position:static}.story-side .about-logo{max-width:240px}.story-card{padding:30px 24px}}
+
+/* carte "voir notre travail" (accueil) */
+.work-card{position:relative;background:var(--navy2);border:1px solid rgba(250,247,241,.14);border-radius:22px;padding:44px 40px;color:var(--cream);box-shadow:0 30px 70px rgba(0,0,0,.35)}
+.work-card .viewfinder{position:absolute;inset:16px;pointer-events:none}
+.work-card .viewfinder i{position:absolute;width:30px;height:30px;border:0 solid var(--gold)}
+.work-card .viewfinder i:nth-child(1){top:0;left:0;border-top-width:3px;border-left-width:3px}
+.work-card .viewfinder i:nth-child(2){top:0;right:0;border-top-width:3px;border-right-width:3px}
+.work-card .viewfinder i:nth-child(3){bottom:0;left:0;border-bottom-width:3px;border-left-width:3px}
+.work-card .viewfinder i:nth-child(4){bottom:0;right:0;border-bottom-width:3px;border-right-width:3px}
+.work-card .ico{background:var(--gold)}.work-card .ico svg{stroke:var(--navy)}
+.work-card h3{color:var(--cream);font-size:1.6rem;margin-bottom:.7rem}
+.work-card p{color:rgba(250,247,241,.78);font-size:1rem;max-width:none}
+.work-list{list-style:none;display:grid;gap:.6rem;margin:1.4rem 0 1.8rem}
+.work-list li{display:flex;gap:.6rem;align-items:center;font-size:.95rem}
+.work-card .mini{background:rgba(227,162,59,.18)}.work-card .mini svg{stroke:var(--gold)}
